@@ -6,4 +6,5 @@ Anyone who's worked on a software product knows that versioning of the component
 
 ## Task 1: Sign up for a free GitHub account
 1. Open your preferred browser such as Chrome, Firefox, or Safari.
+1. In the upper right corner, click the **Sign Up** button.
 1. 
