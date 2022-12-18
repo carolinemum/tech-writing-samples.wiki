@@ -10,3 +10,5 @@ Anyone who's worked on a software product knows that versioning of the component
 ![](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.16.34%20PM.png)
 1. Go to the email account you signed up with to obtain the access code, and type it into the screen that displays.
 ![](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.17.30%20PM.png)
+1. For now, click the "Collaborate..." box in the screen that display as below.
+![](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.20.11%20PM.png)
