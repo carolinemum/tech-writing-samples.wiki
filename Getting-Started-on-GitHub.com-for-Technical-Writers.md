@@ -1,0 +1,6 @@
+# GitHub On Any Browser: A Quick-Start Guide
+## What is GitHub?
+_**GitHub**_ began as a cloud-based code repository for software developers. At present, the repository includes many types of files associated with software products -- such as web sites, widgets, illustrations, photos, and user help documentation. 
+
+Anyone who's worked on a software product knows that versioning of the components, whether the code itself or the related files, versioning is crucial and difficult to manage manually. GitHub runs on _**Git**_ technology, a robust versioning software that allows multiple users to write code and add or subtract the other files while Git works in the background to keep everything versioned properly. It's therefore easy to track changes to the software project and to go back to previous versions whenever necessary.
+
