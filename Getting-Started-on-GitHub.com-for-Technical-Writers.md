@@ -7,6 +7,6 @@ Anyone who's worked on a software product knows that versioning of the component
 ## Task 1: Sign up for a free GitHub account
 1. Open your preferred browser such as Chrome, Firefox, or Safari.
 1. In the upper right corner, click the **Sign Up** button. The screen shown below displays. Fill in the requested information and complete any other information requests that pop up.
-![](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.16.34%20PM.png)
+[](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.16.34%20PM.png)
 1. Because GitHub uses multi-factor authentication (MFA), you will need to go to the email account you signed up with to obtain an access code.
-![](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.17.30%20PM.png)
+[](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.17.30%20PM.png)
