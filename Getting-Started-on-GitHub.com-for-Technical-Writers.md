@@ -4,3 +4,6 @@ _**GitHub**_ began as a cloud-based code repository for software developers. At 
 
 Anyone who's worked on a software product knows that versioning of the components, whether the code itself or the related files, versioning is crucial and difficult to manage manually. GitHub runs on _**Git**_ technology, a robust versioning software that allows multiple users to write code and add or subtract the other files while Git works in the background to keep everything versioned properly. It's therefore easy to track changes to the software project and to go back to previous versions whenever necessary.
 
+## Task 1: Sign up for a free GitHub account
+1. Open your preferred browser such as Chrome, Firefox, or Safari.
+1. 
