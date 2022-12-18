@@ -1,10 +1,31 @@
+Welcome to the tech-writing-samples wiki!
+
 # Heading 1
 
-The world of technical communications is changing. Back in the day, when it came to software documentation, writers defined a few terms, wrote a few procedures, and pressed print. Nowadays, tech writers need to do a whole lot more. We need to plan and prepare, create, structure and organize, classify using metadata and tagging, deliver, and maintain documentation. It's a whole world of change.
+The world of technical communications is changing. Back in the day, when it came to software documentation, writers defined a few terms, wrote a few procedures, and pressed "print." Nowadays, tech writers need to do a whole lot more. We need to plan and prepare, create, structure and organize, classify using metadata and tagging, deliver (usually to the web), and maintain the documentation. This amounts to a whole world of change.
 
 ## Heading 2
 
+
+| col1 | col2| col3 |
+--- | --- | ---
+
+
 ### Heading 3
 
+Tables in the wiki:
 
-Welcome to the tech-writing-samples wiki!
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
