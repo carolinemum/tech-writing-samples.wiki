@@ -1,5 +1,11 @@
 Welcome to the tech-writing-samples wiki!
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 # Heading 1
 
 The world of technical communications is changing. Back in the day, when it came to software documentation, writers defined a few terms, wrote a few procedures, and pressed "print." Nowadays, tech writers need to do a whole lot more. We need to plan and prepare, create, structure and organize, classify using metadata and tagging, deliver (usually to the web), and maintain the documentation. This amounts to a whole world of change.
@@ -23,9 +29,5 @@ Tables in the wiki:
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
+
 
