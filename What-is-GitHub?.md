@@ -10,7 +10,7 @@ ghg
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=iv8rSLsi1xo">
-         <img src="https://img.youtube.com/vi/Z-iv8rSLsi1xo/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/iv8rSLsi1xo/0.jpg" style="width:100%;">
       </a>
 </div>
 
