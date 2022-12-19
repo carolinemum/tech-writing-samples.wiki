@@ -1,5 +1,5 @@
 Welcome to the tech-writing-samples wiki!
-
+# Getting Started on GitHub for Tech Writers
 #Table of Contents
 1. [Task 1](https://github.com/carolinemum/tech-writing-samples/wiki/Getting-Started-on-GitHub.com-for-Technical-Writers#task-1-sign-up-for-a-free-github-account)
 1. [Task 2](https://github.com/carolinemum/tech-writing-samples/wiki/Task-2#task-2-create-your-first-code-repository)
