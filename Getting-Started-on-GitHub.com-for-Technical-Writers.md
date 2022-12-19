@@ -2,7 +2,7 @@
 ## What is GitHub?
 _**GitHub**_ began as a cloud-based code repository for software developers. At present, the repository includes many types of files associated with software products -- such as web sites, widgets, illustrations, photos, and user help documentation. 
 
-Anyone who's worked on a software product knows that versioning the component files, whether of the code itself or of related files such as images, versioning is crucial and difficult to manage manually. With GitHub, there's no need to version any file manually. GitHub runs on _**Git**_ technology, a robust versioning software that allows multiple users to create files, and Git works in the background to keep everything versioned properly. In GitHub, it's so easy to track changes to the software project, compare file versions, and go back to previous versions whenever necessary.
+Anyone who's worked on a software product knows that _versioning_ the component files, whether of the code itself or of related files such as images, is crucial and difficult to manage manually. With GitHub, there's no need to version any file manually. GitHub runs on _**Git**_ technology, a robust versioning software that allows multiple users to create and update files while Git works in the background to keep everything versioned properly. In GitHub, it's so easy to track changes to a software project, compare file versions, and go back to previous versions whenever necessary.
 
 ## Task 1: Sign up for a free GitHub account
 1. Open your preferred browser such as Chrome, Firefox, or Safari.
