@@ -1,6 +1,6 @@
 # GitHub On Any Browser: A Quick-Start Guide
 ## What is GitHub?
-GitHub began as a cloud-based code repository for software developers. At present, the repository includes many types of files associated with software products -- such as web sites, widgets, illustrations, photos, and user help documentation. The basic GitHub file type is HTML. GitHub includes a simpler version of HTML, called Markdown.
+GitHub began as a cloud-based code repository for software developers. At present, the repository includes many types of files associated with software products -- such as web sites, widgets, illustrations, photos, and user help documentation. The basic GitHub file type is HTML. GitHub includes a simpler version of HTML called Markdown.
 
 If you've worked on a software product, you know that versioning the component files, whether of the code itself or of related files such as images, is crucial and difficult to manage manually. With GitHub, there's no need to version any file manually. 
 
