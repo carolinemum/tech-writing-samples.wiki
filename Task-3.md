@@ -4,3 +4,5 @@
 
 ![](https://github.com/carolinemum/tech-writing-samples/blob/main/Screen%20Shot%202022-12-18%20at%204.22.20%20PM.png)
 
+1. The new file space displays as shown in the sample below. 
+
