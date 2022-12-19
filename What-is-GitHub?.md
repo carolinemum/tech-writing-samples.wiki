@@ -6,7 +6,7 @@ Anyone who's worked on a software product knows that versioning the component fi
 
 GitHub runs on Git technology, a robust versioning software that allows multiple users to create and update files while Git works in the background to keep everything versioned properly. In GitHub, because Git tracks all changes to the software project, it's so easy to compare file versions and go back to previous versions whenever necessary.
 ### Detailed Overview
-ghg
+This eight-minute video gives a detailed overview of GitHub:
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=iv8rSLsi1xo target="_blank"">
