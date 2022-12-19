@@ -1,6 +1,10 @@
 ## About GitHub?
 ### Summary
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+GitHub began as a cloud-based code repository for software developers. At present, the repository includes many types of files associated with software products -- such as web sites, widgets, illustrations, photos, and user help documentation.
+
+Anyone who's worked on a software product knows that versioning the component files, whether of the code itself or of related files such as images, is crucial and difficult to manage manually. With GitHub, there's no need to version any file manually. 
+
+GitHub runs on Git technology, a robust versioning software that allows multiple users to create and update files while Git works in the background to keep everything versioned properly. In GitHub, because Git tracks all changes to the software project, it's so easy to compare file versions and go back to previous versions whenever necessary.
 ### Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
